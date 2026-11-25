@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#6B7A47" />
+  <title>Fixly — цифровая платформа ОСИ и ЖКХ Казахстана</title>
+  <meta
+    name="description"
+    content="Fixly объединяет председателей ОСИ/ПТ, жителей и проверенных мастеров города: заявки с фото и AI, отчёты по Приказу № 163, счётчики ИПУ, QR-пропуска и проверенные APK/iOS-сборки."
+  />
+  <link rel="icon" type="image/png" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="assets/icon-192.png" alt="Fixly" class="brand-logo" width="38" height="38" />
+        <div class="brand-text">
+          <span class="brand-name">Fixly</span>
+          <span class="brand-sub" data-i18n="brand_sub">Платформа ОСИ • Казахстан</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="#about" data-i18n="nav_about">О проекте</a>
+        <a href="#roles" data-i18n="nav_roles">Польза</a>
+        <a href="#download" data-i18n="nav_download">Скачать</a>
+        <a href="#pricing" data-i18n="nav_pricing">Тарифы</a>
+        <a href="#video" data-i18n="nav_video">Видео</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Язык">
+          <button type="button" class="lang-btn active" data-lang="ru">RU</button>
+          <button type="button" class="lang-btn" data-lang="kk">KZ</button>
+        </div>
+        <button
+          type="button"
+          id="themeToggle"
+          class="icon-btn"
+          aria-label="Переключить тему"
+          title="Светлая / тёмная тема"
+        >
+          ◐
+        </button>
+        <a href="#download" class="btn btn-primary btn-sm header-cta" data-i18n="header_cta">
+          Скачать
+        </a>
+        <button
+          type="button"
+          id="menuToggle"
+          class="icon-btn mobile-menu-btn"
+          aria-label="Меню"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer" hidden>
+      <a href="#about" data-i18n="nav_about">О проекте</a>
+      <a href="#roles" data-i18n="nav_roles">Польза</a>
+      <a href="#download" data-i18n="nav_download">Скачать</a>
+      <a href="#pricing" data-i18n="nav_pricing">Тарифы</a>
+      <a href="#video" data-i18n="nav_video">Видео</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="badge" data-i18n="hero_badge">🇰🇿 Стартап для жилых домов Казахстана</div>
+          <h1>
+            <span data-i18n="hero_title_1">Управление домом ОСИ</span>
+            <span class="accent-text" data-i18n="hero_title_2">без хаоса в WhatsApp и бумаг</span>
+          </h1>
+          <p class="hero-desc" data-i18n="hero_desc">
+            Единая цифровая экосистема для председателей ОСИ/ПТ, жителей и проверенных мастеров города.
+            Заявки с фото и ИИ, прозрачные квитанции, отчёты по Приказу № 163, счётчики ИПУ и гостевые QR-пропуска.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#download" class="btn btn-primary btn-lg" data-i18n="hero_btn_download">
+              Скачать установочный файл
+            </a>
+            <a href="#about" class="btn btn-outline btn-lg" data-i18n="hero_btn_more">
+              О чём стартап и польза
+            </a>
+          </div>
+
+          <div class="trust-row">
+            <span class="trust-pill" data-i18n="trust_1">✓ По Закону РК о ЖО и Приказу № 163</span>
+            <span class="trust-pill" data-i18n="trust_2">✓ 0 ₸ старт для 1 дома</span>
+            <span class="trust-pill" data-i18n="trust_3">✓ Проверка релизов на VirusTotal</span>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="showcase-card">
+            <div class="showcase-header">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="showcase-label" data-i18n="showcase_label">Мобильное приложение + Веб-кабинет</span>
+            </div>
+            <div class="showcase-body">
+              <img
+                src="assets/Fixly-iOS-Simulator.png"
+                alt="Интерфейс мобильного приложения Fixly"
+                class="phone-preview"
+              />
+              <div class="stats-stack">
+                <div class="mini-stat">
+                  <strong data-i18n="stat_1_val">4 роли</strong>
+                  <span data-i18n="stat_1_lbl">Житель • Председатель • Мастер • Админ</span>
+                </div>
+                <div class="mini-stat">
+                  <strong data-i18n="stat_2_val">RU / KK / EN</strong>
+                  <span data-i18n="stat_2_lbl">Интерфейс + автоперевод в чатах заявок</span>
+                </div>
+                <div class="mini-stat">
+                  <strong data-i18n="stat_3_val">AI + OCR</strong>
+                  <span data-i18n="stat_3_lbl">Распознавание дефектов и счётчиков по фото</span>
+                </div>
+                <div class="mini-stat">
+                  <strong data-i18n="stat_4_val">91 тест</strong>
+                  <span data-i18n="stat_4_lbl">Проверено автотестами и Docker-сборкой</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- О чём стартап -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="about_eyebrow">ЗАЧЕМ СОЗДАН FIXLY</span>
+          <h2 data-i18n="about_title">Решаем главную боль домов Казахстана</h2>
+          <p data-i18n="about_subtitle">
+            После реформы КСК → ОСИ/ПТ тысячи домов столкнулись с одной проблемой: жители не доверяют сборам,
+            а председатель тонет в ночных звонках и таблицах Excel.
+          </p>
+        </div>
+
+        <div class="compare-grid">
+          <article class="card problem-card">
+            <div class="card-badge badge-danger" data-i18n="before_badge">Без Fixly</div>
+            <h3 data-i18n="before_title">Хаос в чатах и недоверие</h3>
+            <ul class="check-list cross-list">
+              <li data-i18n="before_1">Заявки о протечках и поломках теряются среди 300 сообщений в WhatsApp.</li>
+              <li data-i18n="before_2">Председатель вручную сводит выписки и тратит вечера на отчёт по форме № 163.</li>
+              <li data-i18n="before_3">Жители не видят, куда ушли целевые взносы и какой остаток на сберегательном счёте.</li>
+              <li data-i18n="before_4">Поиск проверенного сантехника или электрика превращается в обзвон случайных объявлений.</li>
+            </ul>
+          </article>
+
+          <article class="card solution-card">
+            <div class="card-badge badge-success" data-i18n="after_badge">С платформой Fixly</div>
+            <h3 data-i18n="after_title">Порядок, отчётность и свой маркетплейс</h3>
+            <ul class="check-list">
+              <li data-i18n="after_1">Каждая заявка имеет фото/аудио, статус («Принята → В работе → Решена») и историю.</li>
+              <li data-i18n="after_2">Автоотчёты по Приказу № 163 (PDF/Excel), импорт выписок 1С/Kaspi CSV и претензии должникам в 1 клик.</li>
+              <li data-i18n="after_3">Жители видят начисления, платят по реквизитам, сдают показания ИПУ по фото (AI OCR) и выпускают QR-пропуска.</li>
+              <li data-i18n="after_4">Открытые заявки можно отправить на городскую биржу мастеров Fixly и выбрать лучший отклик по цене и отзывам.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Польза по ролям -->
+    <section id="roles" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="roles_eyebrow">ПОЛЬЗА ДЛЯ КАЖДОГО УЧАСТНИКА</span>
+          <h2 data-i18n="roles_title">Три роли — единая система дома</h2>
+          <p data-i18n="roles_subtitle">Выберите роль, чтобы посмотреть конкретную выгоду и инструменты в веб-кабинете и приложении.</p>
+        </div>
+
+        <div class="role-tabs" role="tablist">
+          <button type="button" class="role-tab active" data-role="resident" data-i18n="tab_resident">
+            🏠 Жителям дома
+          </button>
+          <button type="button" class="role-tab" data-role="chairman" data-i18n="tab_chairman">
+            🏛️ Председателю ОСИ / ПТ
+          </button>
+          <button type="button" class="role-tab" data-role="master" data-i18n="tab_master">
+            🔧 Мастерам и подрядчикам
+          </button>
+        </div>
+
+        <div id="rolePanels" class="role-panels">
+          <div class="role-panel active" data-role-panel="resident">
+            <div class="features-grid">
+              <article class="card feature-card">
+                <div class="feature-icon">📸</div>
+                <h3 data-i18n="r_f1_t">Заявки с фото, голосом и AI-сканером</h3>
+                <p data-i18n="r_f1_d">Сфотографируйте проблему — ИИ сам определит категорию и составит описание; в чате работают аудиосообщения и перевод RU/KK.</p>
+              </article>
+              <article class="card feature-card">
+                <div class="feature-icon">💧</div>
+                <h3 data-i18n="r_f2_t">Счётчики ИПУ по фото (OCR)</h3>
+                <p data-i18n="r_f2_d">Передавайте показания воды, тепла и электричества за 5 секунд: камера считывает цифры и предупреждает о резких скачках.</p>
+              </article>
+              <article class="card feature-card">
+                <div class="feature-icon">🧾</div>
+                <h3 data-i18n="r_f3_t">Квитанции PDF и отчёты № 163</h3>
+                <p data-i18n="r_f3_d">История начислений, оплат и долга по каждому бакету (РСЖ, целевой, капремонт) + чтение опубликованных отчётов председателя.</p>
+              </article>
+              <article class="card feature-card">
+                <div class="feature-icon">🪪</div>
+                <h3 data-i18n="r_f4_t">Гостевые QR-пропуска и iKomek 109</h3>
+                <p data-i18n="r_f4_d">Временные QR-пропуска для курьеров и авто без звонков охране, а также быстрая отправка городских жалоб в службу iKomek 109.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="role-panel" data-role-panel="chairman" hidden>
+            <div class="features-grid">
+              <article class="card feature-card">
+                <div class="feature-icon">📊</div>
+                <h3 data-i18n="c_f1_t">Финансы, тарифы и отчёт № 163</h3>
+                <p data-i18n="c_f1_d">Управление тарифами, массовое начисление по м², учёт банковских счетов (текущий и сберегательный), расходов и выгрузка в Excel/PDF.</p>
+              </article>
+              <article class="card feature-card">
+                <div class="feature-icon">⚖️</div>
+                <h3 data-i18n="c_f2_t">Досудебные претензии в 1 клик</h3>
+                <p data-i18n="c_f2_d">Автоматический расчёт задолженности и готовый бланк досудебной претензии для нотариуса и исполнительной надписи прямо по квартире.</p>
+              </article>
+              <article class="card feature-card">
+                <div class="feature-icon">📑</div>
+                <h3 data-i18n="c_f3_t">Импорт квартир и банковских выписок</h3>
+                <p data-i18n="c_f3_d">Загрузка шахматки дома из Excel за секунды, сверка выписок 1С и Kaspi CSV/XLSX с ручной привязкой нераспознанных платежей.</p>
+              </article>
+              <article class="card feature-card">
+                <div class="feature-icon">🗳️</div>
+                <h3 data-i18n="c_f4_t">Мульти-дом, опросы по м² и AI-помощник</h3>
+                <p data-i18n="c_f4_d">Переключайтесь между несколькими домами и ОСИ прямо с телефона, запускайте опросы с расчётом кворума по площади и советуйтесь с ИИ.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="role-panel" data-role-panel="master" hidden>
+            <div class="features-grid">
+              <article class="card feature-card">
+                <div class="feature-icon">🛠️</div>
+                <h3 data-i18n="m_f1_t">Прямая лента заказов ОСИ города</h3>
+                <p data-i18n="m_f1_d">Реальные заявки от домов вашего города по сантехнике, электрике, лифтам и уборке без посредников и рекламного спама.</p>
+              </article>
+              <article class="card feature-card">
+                <div class="feature-icon">⭐</div>
+                <h3 data-i18n="m_f2_t">Портфолио, карта и честный рейтинг</h3>
+                <p data-i18n="m_f2_d">Добавляйте фото выполненных работ, отображайтесь на карте города и получайте оценки от реальных заказчиков после закрытия заявки.</p>
+              </article>
+              <article class="card feature-card">
+                <div class="feature-icon">📹</div>
+                <h3 data-i18n="m_f3_t">Видеоосмотр до выезда</h3>
+                <p data-i18n="m_f3_d">Встроенный видеозвонок WebRTC помогает оценить поломку и нужные запчасти заранее, экономя время на холостых выездах.</p>
+              </article>
+              <article class="card feature-card">
+                <div class="feature-icon">📱</div>
+                <h3 data-i18n="m_f4_t">Отклики и контроль в одном месте</h3>
+                <p data-i18n="m_f4_d">Предлагайте цену, отслеживайте статус отклика и общайтесь с жителем или председателем прямо в треде заявки.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Скачать и проверить на VirusTotal -->
+    <section id="download" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="dl_eyebrow">УСТАНОВОЧНЫЕ ПРОГРАММЫ И БЕЗОПАСНОСТЬ</span>
+          <h2 data-i18n="dl_title">Скачать Fixly и проверить файлы на VirusTotal</h2>
+          <p data-i18n="dl_subtitle">
+            Пока приложение проходит этапы публикации в магазинах, мы выкладываем официальные установочные сборки через GitHub Releases
+            с открытой контрольной суммой SHA-256 и ссылкой на отчёт 70+ антивирусов VirusTotal.
+          </p>
+        </div>
+
+        <div class="notice-banner" id="releaseSourceBanner">
+          <div>
+            <strong data-i18n="dl_source_title">Прозрачная дистрибуция без скрытого кода</strong>
+            <p id="releaseMetaText" data-i18n="dl_source_desc">
+              Ссылки подгружаются из GitHub Releases автоматически. Проверяйте хэш SHA-256 перед установкой.
+            </p>
+          </div>
+          <a
+            id="allReleasesLink"
+            href="https://github.com/Aleks-48/Fixly-site/releases"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline btn-sm"
+            data-i18n="dl_all_releases"
+          >
+            Все релизы на GitHub ↗
+          </a>
+        </div>
+
+        <div class="installers-grid">
+          <!-- Android APK -->
+          <article class="card installer-card">
+            <div class="installer-top">
+              <div class="platform-pill android-pill">🤖 Android APK</div>
+              <span class="version-tag" id="androidVersionTag">Ожидает APK в Release</span>
+            </div>
+            <h3 data-i18n="apk_title">Установщик для Android</h3>
+            <p class="installer-desc" data-i18n="apk_desc">
+              Полноценное нативное Flutter-приложение для Android 8.0+. Подходит для председателей, жителей и мастеров.
+            </p>
+
+            <div class="hash-box">
+              <div class="hash-head">
+                <span>SHA-256</span>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  data-copy-target="androidShaText"
+                  data-i18n="copy_btn"
+                >
+                  Копировать
+                </button>
+              </div>
+              <code id="androidShaText">Загрузите .apk в GitHub Release — SHA-256 появится автоматически</code>
+            </div>
+
+            <div class="installer-actions">
+              <a
+                id="androidDownloadBtn"
+                href="https://github.com/Aleks-48/Fixly-site/releases"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                data-i18n="apk_btn_dl"
+              >
+                Скачать Android (.apk)
+              </a>
+              <a
+                id="androidVtBtn"
+                href="https://www.virustotal.com/gui/home/upload"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-vt"
+                data-i18n="btn_vt"
+              >
+                🛡️ Отчёт VirusTotal ↗
+              </a>
+            </div>
+
+            <details class="install-help">
+              <summary data-i18n="apk_help_summary">
+                Как установить на Samsung / Android (если просит разрешение)
+              </summary>
+              <ol>
+                <li data-i18n="apk_s1">Нажмите «Скачать Android (.apk)» и откройте файл из шторки уведомлений.</li>
+                <li data-i18n="apk_s2">При запросе системы разрешите установку из браузера («Неизвестные приложения»).</li>
+                <li data-i18n="apk_s3">На Samsung (One UI 6.1+): если система блокирует APK, временно выключите Настройки → Безопасность → Автоблокировка (Auto Blocker).</li>
+              </ol>
+            </details>
+          </article>
+
+          <!-- iOS / PWA -->
+          <article class="card installer-card">
+            <div class="installer-top">
+              <div class="platform-pill ios-pill"> iPhone (iOS / PWA)</div>
+              <span class="version-tag" id="iosVersionTag">v2.0.0+8 • 18 МБ</span>
+            </div>
+            <h3 data-i18n="ios_title">Веб-приложение (PWA) и IPA-архив</h3>
+            <p class="installer-desc" data-i18n="ios_desc">
+              На iPhone установка без компьютера и Apple-подписи проще всего через PWA в Safari («На экран Домой»).
+              Для ручной установки через AltStore / SideStore доступен IPA-файл сборки № 8.
+            </p>
+
+            <div class="hash-box">
+              <div class="hash-head">
+                <span>SHA-256 (Fixly-2.0.0-8-iPhone-LAN-unsigned.ipa)</span>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  data-copy-target="iosShaText"
+                  data-i18n="copy_btn"
+                >
+                  Копировать
+                </button>
+              </div>
+              <code id="iosShaText">11964eef75df4fcf9ad91cbcf76c79f9e66469d5e5c7bcafef4f932c3b572827</code>
+            </div>
+
+            <div class="installer-actions">
+              <a
+                id="pwaOpenBtn"
+                href="#pwa-guide"
+                class="btn btn-primary"
+                data-i18n="ios_btn_pwa"
+              >
+                Инструкция PWA (для всех iPhone)
+              </a>
+              <a
+                id="iosDownloadBtn"
+                href="https://github.com/Aleks-48/Fixly-site/releases"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+                data-i18n="ios_btn_ipa"
+              >
+                Скачать .ipa (AltStore / Xcode)
+              </a>
+              <a
+                id="iosVtBtn"
+                href="https://www.virustotal.com/gui/file/11964eef75df4fcf9ad91cbcf76c79f9e66469d5e5c7bcafef4f932c3b572827"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-vt"
+                data-i18n="btn_vt"
+              >
+                🛡️ Отчёт VirusTotal ↗
+              </a>
+            </div>
+
+            <details class="install-help" id="pwa-guide">
+              <summary data-i18n="ios_help_summary">
+                Как поставить на iPhone за 3 секунды без App Store (PWA)
+              </summary>
+              <ol>
+                <li data-i18n="ios_s1">Откройте живой веб-кабинет Fixly в браузере Safari на iPhone.</li>
+                <li data-i18n="ios_s2">Нажмите внизу иконку «Поделиться» (квадрат со стрелкой вверх).</li>
+                <li data-i18n="ios_s3">Выберите «На экран «Домой»» — на рабочем столе появится иконка Fixly как обычное приложение.</li>
+              </ol>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Тарифы и калькулятор -->
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="pr_eyebrow">ПРОЗРАЧНАЯ ЭКОНОМИКА</span>
+          <h2 data-i18n="pr_title">Тарифы Fixly с бесплатным стартом</h2>
+          <p data-i18n="pr_subtitle">
+            Протестируйте платформу на одном доме за 0 ₸ или рассчитайте стоимость полного бухгалтерского и AI-функционала по числу квартир.
+          </p>
+        </div>
+
+        <div class="free-tier-card">
+          <div>
+            <span class="card-badge badge-success" data-i18n="free_badge">0 ₸ / навсегда для пилота</span>
+            <h3 data-i18n="free_title">Тариф «Старт» — бесплатно для 1 дома</h3>
+            <p data-i18n="free_desc">
+              Объявления, приём и ведение заявок с фото, быстрые опросы жителей и базовые уведомления в Telegram — без абонентской платы, чтобы дом спокойно убедился в пользе.
+            </p>
+          </div>
+          <a href="#video" class="btn btn-primary" data-i18n="free_cta">Подключить пилот →</a>
+        </div>
+
+        <div class="calc-card">
+          <div class="calc-controls">
+            <label class="calc-field">
+              <span class="calc-label">
+                <span data-i18n="calc_apts">Количество квартир в доме:</span>
+                <strong id="aptsVal">80</strong>
+              </span>
+              <input id="aptsSlider" type="range" min="10" max="500" step="5" value="80" />
+            </label>
+
+            <label class="calc-field">
+              <span class="calc-label">
+                <span data-i18n="calc_months">Период оплаты (мес.):</span>
+                <strong id="monthsVal">1</strong>
+              </span>
+              <input id="monthsSlider" type="range" min="1" max="12" step="1" value="1" />
+            </label>
+
+            <label class="pilot-toggle">
+              <input type="checkbox" id="pilotCheckbox" />
+              <span data-i18n="calc_pilot">Реферальный пилот: Стандарт по 50 ₸ / кв (первые 3 месяца)</span>
+            </label>
+          </div>
+
+          <div class="plans-grid">
+            <article class="plan-card">
+              <div class="plan-head">
+                <h4 data-i18n="plan_std">Стандарт</h4>
+                <span class="plan-rate" id="stdRate">120 ₸ / кв</span>
+              </div>
+              <div class="plan-total" id="stdTotal">9 600 ₸</div>
+              <p class="plan-note" data-i18n="plan_std_note">Объявления, заявки, квитанции, опросы с кворумом м², ИПУ и QR-пропуска.</p>
+            </article>
+
+            <article class="plan-card plan-featured">
+              <div class="plan-head">
+                <h4 data-i18n="plan_vip">VIP (популярный)</h4>
+                <span class="plan-rate">140 ₸ / кв</span>
+              </div>
+              <div class="plan-total" id="vipTotal">11 200 ₸</div>
+              <p class="plan-note" data-i18n="plan_vip_note">Всё из «Стандарта» + AI-помощник и отчёты по Приказу № 163 (PDF/Excel).</p>
+            </article>
+
+            <article class="plan-card">
+              <div class="plan-head">
+                <h4 data-i18n="plan_max">Max</h4>
+                <span class="plan-rate">160 ₸ / кв</span>
+              </div>
+              <div class="plan-total" id="maxTotal">12 800 ₸</div>
+              <p class="plan-note" data-i18n="plan_max_note">Расширенный контроль выписок, претензии нотариусу и приоритетная поддержка.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Видеоинструкции и контакты -->
+    <section id="video" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="vid_eyebrow">ОБУЧЕНИЕ ЗА 2 МИНУТЫ</span>
+          <h2 data-i18n="vid_title">Видеоинструкции и связь с командой Fixly</h2>
+          <p data-i18n="vid_subtitle">Наглядные ролики для председателей ОСИ и жителей + прямые каналы поддержки.</p>
+        </div>
+
+        <div class="video-grid">
+          <a
+            href="https://youtu.be/1l0IeDFhXS0"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="card video-card"
+          >
+            <span class="video-play">▶</span>
+            <h3 data-i18n="v1_t">Быстрый старт и вход</h3>
+            <p data-i18n="v1_d">Как войти в Fixly без пароля через Telegram-бота за 30 секунд.</p>
+          </a>
+          <a
+            href="https://youtu.be/6VHxtXRnv3E"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="card video-card"
+          >
+            <span class="video-play">▶</span>
+            <h3 data-i18n="v2_t">Заявки и работа с мастером</h3>
+            <p data-i18n="v2_d">Как подать заявку с фото и отследить статус выполнения ремонта.</p>
+          </a>
+          <a
+            href="https://youtube.com/shorts/r9n6Fv4aP00"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="card video-card"
+          >
+            <span class="video-play">▶</span>
+            <h3 data-i18n="v3_t">Отчёты ОСИ и квитанции</h3>
+            <p data-i18n="v3_d">Краткий обзор финансового раздела для председателя и жителей.</p>
+          </a>
+        </div>
+
+        <div class="contact-strip">
+          <div>
+            <h3 data-i18n="contact_title">Нужен демо-доступ для вашего дома или грантовой комиссии?</h3>
+            <p data-i18n="contact_desc">Напишите нам в Telegram или WhatsApp — покажем живую систему и подключим тестовое ОСИ.</p>
+          </div>
+          <div class="contact-btns">
+            <a
+              href="https://t.me/fixlyosibot"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Telegram @fixlyosibot ↗
+            </a>
+            <a
+              href="https://wa.me/77055966486"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              WhatsApp +7 705 596 64 86 ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Fixly</strong> — <span data-i18n="footer_sub">Цифровая платформа управления домами Казахстана 🇰🇿</span>
+      </div>
+      <div class="footer-meta">
+        <span>GitHub Pages + GitHub Releases + VirusTotal SHA-256</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

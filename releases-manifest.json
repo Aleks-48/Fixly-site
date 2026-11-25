@@ -1,0 +1,18 @@
+{
+  "githubRepo": "Aleks-48/Fixly-site",
+  "version": "v2.0.0",
+  "pwaUrl": "",
+  "android": {
+    "name": "Fixly-Android-release.apk",
+    "version": "Ожидает публикации .apk",
+    "url": "https://github.com/Aleks-48/Fixly-site/releases",
+    "sha256": ""
+  },
+  "ios": {
+    "name": "Fixly-2.0.0-8-iPhone-LAN-unsigned.ipa",
+    "version": "v2.0.0+8",
+    "size": 18874368,
+    "url": "https://github.com/Aleks-48/Fixly-site/releases",
+    "sha256": "11964eef75df4fcf9ad91cbcf76c79f9e66469d5e5c7bcafef4f932c3b572827"
+  }
+}
