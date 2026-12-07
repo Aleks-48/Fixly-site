@@ -3,10 +3,11 @@
   "version": "v2.0.0",
   "pwaUrl": "",
   "android": {
-    "name": "Fixly-Android-release.apk",
-    "version": "Ожидает публикации .apk",
-    "url": "https://github.com/Aleks-48/Fixly-site/releases/tag/v2.0.0",
-    "sha256": ""
+    "name": "Fixly-2.0.0-Android.apk",
+    "version": "v2.0.0",
+    "size": 101705800,
+    "url": "https://github.com/Aleks-48/Fixly-site/releases/download/v2.0.0/Fixly-2.0.0-Android.apk",
+    "sha256": "71d10bd5b11fcf32a0b9bda4f42674c046aeee3dd2d1eedf79834dbd4019cc97"
   },
   "ios": {
     "name": "Fixly-2.0.0-iPhone-unsigned.ipa",
