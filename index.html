@@ -171,8 +171,8 @@
             <h3 data-i18n="after_title">Порядок, отчётность и свой маркетплейс</h3>
             <ul class="check-list">
               <li data-i18n="after_1">Каждая заявка имеет фото/аудио, статус («Принята → В работе → Решена») и историю.</li>
-              <li data-i18n="after_2">Автоотчёты по Приказу № 163 (PDF/Excel), импорт выписок 1С/Kaspi CSV и претензии должникам в 1 клик.</li>
-              <li data-i18n="after_3">Жители видят начисления, платят по реквизитам, сдают показания ИПУ по фото (AI OCR) и выпускают QR-пропуска.</li>
+              <li data-i18n="after_2">Автоотчёты по Приказу № 163 (PDF/Excel) и претензии должникам в 1 клик; банковские выписки 1С/Kaspi — демо-режим (без банковских API-ключей).</li>
+              <li data-i18n="after_3">Жители передают показания счётчиков (ИПУ) по фото (AI OCR), видят начисления, квитанции и выпускают гостевые QR-пропуска.</li>
               <li data-i18n="after_4">Открытые заявки можно отправить на городскую биржу мастеров Fixly и выбрать лучший отклик по цене и отзывам.</li>
             </ul>
           </article>
@@ -211,13 +211,13 @@
               </article>
               <article class="card feature-card">
                 <div class="feature-icon">💧</div>
-                <h3 data-i18n="r_f2_t">Счётчики ИПУ по фото (OCR)</h3>
-                <p data-i18n="r_f2_d">Передавайте показания воды, тепла и электричества за 5 секунд: камера считывает цифры и предупреждает о резких скачках.</p>
+                <h3 data-i18n="r_f2_t">Показания счётчиков (ИПУ) по фото (OCR)</h3>
+                <p data-i18n="r_f2_d">Передавайте показания счётчиков воды, тепла и электричества за 5 секунд: камера считывает цифры, сохраняет историю и предупреждает о резких скачках.</p>
               </article>
               <article class="card feature-card">
                 <div class="feature-icon">🧾</div>
                 <h3 data-i18n="r_f3_t">Квитанции PDF и отчёты № 163</h3>
-                <p data-i18n="r_f3_d">История начислений, оплат и долга по каждому бакету (РСЖ, целевой, капремонт) + чтение опубликованных отчётов председателя.</p>
+                <p data-i18n="r_f3_d">История начислений и долга по каждому бакету (РСЖ, целевой, капремонт) + опубликованные отчёты председателя. Банковская сверка — демо-режим (без банковских API-ключей).</p>
               </article>
               <article class="card feature-card">
                 <div class="feature-icon">🪪</div>
@@ -232,7 +232,7 @@
               <article class="card feature-card">
                 <div class="feature-icon">📊</div>
                 <h3 data-i18n="c_f1_t">Финансы, тарифы и отчёт № 163</h3>
-                <p data-i18n="c_f1_d">Управление тарифами, массовое начисление по м², учёт банковских счетов (текущий и сберегательный), расходов и выгрузка в Excel/PDF.</p>
+                <p data-i18n="c_f1_d">Управление тарифами, массовое начисление по м², учёт расходов и выгрузка отчёта № 163 в Excel/PDF. Банковские счета — демо-режим (без банковских API-ключей).</p>
               </article>
               <article class="card feature-card">
                 <div class="feature-icon">⚖️</div>
@@ -241,8 +241,8 @@
               </article>
               <article class="card feature-card">
                 <div class="feature-icon">📑</div>
-                <h3 data-i18n="c_f3_t">Импорт квартир и банковских выписок</h3>
-                <p data-i18n="c_f3_d">Загрузка шахматки дома из Excel за секунды, сверка выписок 1С и Kaspi CSV/XLSX с ручной привязкой нераспознанных платежей.</p>
+                <h3 data-i18n="c_f3_t">Импорт квартир и банковские выписки (демо)</h3>
+                <p data-i18n="c_f3_d">Загрузка шахматки дома из Excel и контроль показаний счётчиков (ИПУ). Сверка выписок 1С и Kaspi CSV/XLSX — демо-режим (без банковских API-ключей).</p>
               </article>
               <article class="card feature-card">
                 <div class="feature-icon">🗳️</div>
@@ -376,18 +376,18 @@
           <!-- iOS / PWA -->
           <article class="card installer-card">
             <div class="installer-top">
-              <div class="platform-pill ios-pill"> iPhone (iOS / PWA)</div>
-              <span class="version-tag" id="iosVersionTag">v2.0.0+8 • 18 МБ</span>
+              <div class="platform-pill ios-pill"> iPhone (iOS .ipa / PWA)</div>
+              <span class="version-tag" id="iosVersionTag">v2.0.0 • 18.0 МБ</span>
             </div>
-            <h3 data-i18n="ios_title">Веб-приложение (PWA) и IPA-архив</h3>
+            <h3 data-i18n="ios_title">Установщик для iPhone (.ipa) и PWA</h3>
             <p class="installer-desc" data-i18n="ios_desc">
-              На iPhone установка без компьютера и Apple-подписи проще всего через PWA в Safari («На экран Домой»).
-              Для ручной установки через AltStore / SideStore доступен IPA-файл сборки № 8.
+              Прямая загрузка официальной сборки Fixly для iPhone (18.0 МБ / 18 913 101 байт) для установки через AltStore, SideStore или Sideloadly.
+              Без ПК доступен быстрый вариант — веб-приложение (PWA) в Safari.
             </p>
 
             <div class="hash-box">
               <div class="hash-head">
-                <span>SHA-256 (Fixly-2.0.0-8-iPhone-LAN-unsigned.ipa)</span>
+                <span id="iosShaLabel">SHA-256 (Fixly-2.0.0-iPhone-unsigned.ipa)</span>
                 <button
                   type="button"
                   class="copy-btn"
@@ -397,31 +397,31 @@
                   Копировать
                 </button>
               </div>
-              <code id="iosShaText">11964eef75df4fcf9ad91cbcf76c79f9e66469d5e5c7bcafef4f932c3b572827</code>
+              <code id="iosShaText">cdcc4de68dba012d9a596bf0b86753714604798e61127851e50216027c37cc72</code>
             </div>
 
             <div class="installer-actions">
               <a
-                id="pwaOpenBtn"
-                href="#pwa-guide"
-                class="btn btn-primary"
-                data-i18n="ios_btn_pwa"
-              >
-                Инструкция PWA (для всех iPhone)
-              </a>
-              <a
                 id="iosDownloadBtn"
-                href="https://github.com/Aleks-48/Fixly-site/releases"
+                href="https://github.com/Aleks-48/Fixly-site/releases/download/v2.0.0/Fixly-2.0.0-iPhone-unsigned.ipa"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn btn-outline"
+                class="btn btn-primary"
                 data-i18n="ios_btn_ipa"
               >
-                Скачать .ipa (AltStore / Xcode)
+                Скачать iPhone (.ipa)
+              </a>
+              <a
+                id="pwaOpenBtn"
+                href="#pwa-guide"
+                class="btn btn-outline"
+                data-i18n="ios_btn_pwa"
+              >
+                PWA без ПК (Safari)
               </a>
               <a
                 id="iosVtBtn"
-                href="https://www.virustotal.com/gui/file/11964eef75df4fcf9ad91cbcf76c79f9e66469d5e5c7bcafef4f932c3b572827"
+                href="https://www.virustotal.com/gui/file/cdcc4de68dba012d9a596bf0b86753714604798e61127851e50216027c37cc72"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn-vt"
@@ -431,9 +431,21 @@
               </a>
             </div>
 
+            <details class="install-help" id="ipa-guide" open>
+              <summary data-i18n="ios_ipa_summary">
+                Как установить .ipa на iPhone (AltStore / SideStore / Sideloadly)
+              </summary>
+              <ol>
+                <li data-i18n="ios_ipa_s1">Нажмите «Скачать iPhone (.ipa)» и сохраните файл Fixly-2.0.0-iPhone-unsigned.ipa (проверьте SHA-256).</li>
+                <li data-i18n="ios_ipa_s2">AltStore / SideStore: откройте файл в AltStore или SideStore на iPhone («My Apps → +») и подпишите бесплатным Apple ID.</li>
+                <li data-i18n="ios_ipa_s3">Sideloadly (Windows / macOS): подключите iPhone по кабелю, перетащите .ipa в окно Sideloadly, введите Apple ID и нажмите Start.</li>
+                <li data-i18n="ios_ipa_s4">После установки откройте Настройки → Основные → VPN и управление устройством → доверять профилю разработчика (и при запросе включите Режим разработчика в Конфиденциальность и безопасность).</li>
+              </ol>
+            </details>
+
             <details class="install-help" id="pwa-guide">
               <summary data-i18n="ios_help_summary">
-                Как поставить на iPhone за 3 секунды без App Store (PWA)
+                Запасной вариант без ПК: PWA в Safari за 3 секунды
               </summary>
               <ol>
                 <li data-i18n="ios_s1">Откройте живой веб-кабинет Fixly в браузере Safari на iPhone.</li>
@@ -451,21 +463,10 @@
       <div class="container">
         <div class="section-head">
           <span class="eyebrow" data-i18n="pr_eyebrow">ПРОЗРАЧНАЯ ЭКОНОМИКА</span>
-          <h2 data-i18n="pr_title">Тарифы Fixly с бесплатным стартом</h2>
+          <h2 data-i18n="pr_title">Простые тарифы Fixly — без скрытых доплат</h2>
           <p data-i18n="pr_subtitle">
-            Протестируйте платформу на одном доме за 0 ₸ или рассчитайте стоимость полного бухгалтерского и AI-функционала по числу квартир.
+            Два фиксированных тарифа и индивидуальные условия для крупных ЖК/УК. Все функции Fixly уже включены в «Стандарт» за 120 ₸ / кв.
           </p>
-        </div>
-
-        <div class="free-tier-card">
-          <div>
-            <span class="card-badge badge-success" data-i18n="free_badge">0 ₸ / навсегда для пилота</span>
-            <h3 data-i18n="free_title">Тариф «Старт» — бесплатно для 1 дома</h3>
-            <p data-i18n="free_desc">
-              Объявления, приём и ведение заявок с фото, быстрые опросы жителей и базовые уведомления в Telegram — без абонентской платы, чтобы дом спокойно убедился в пользе.
-            </p>
-          </div>
-          <a href="#video" class="btn btn-primary" data-i18n="free_cta">Подключить пилот →</a>
         </div>
 
         <div class="calc-card">
@@ -485,39 +486,34 @@
               </span>
               <input id="monthsSlider" type="range" min="1" max="12" step="1" value="1" />
             </label>
-
-            <label class="pilot-toggle">
-              <input type="checkbox" id="pilotCheckbox" />
-              <span data-i18n="calc_pilot">Реферальный пилот: Стандарт по 50 ₸ / кв (первые 3 месяца)</span>
-            </label>
           </div>
 
           <div class="plans-grid">
             <article class="plan-card">
               <div class="plan-head">
-                <h4 data-i18n="plan_std">Стандарт</h4>
-                <span class="plan-rate" id="stdRate">120 ₸ / кв</span>
+                <h4 data-i18n="plan_start">Старт</h4>
+                <span class="plan-rate" data-i18n="plan_start_rate">0 ₸ / 1 дом</span>
               </div>
-              <div class="plan-total" id="stdTotal">9 600 ₸</div>
-              <p class="plan-note" data-i18n="plan_std_note">Объявления, заявки, квитанции, опросы с кворумом м², ИПУ и QR-пропуска.</p>
+              <div class="plan-total" id="startTotal">0 ₸</div>
+              <p class="plan-note" data-i18n="plan_start_note">1 дом бесплатно: заявки с фото, показания счётчиков (ИПУ), объявления ОСИ, опросы и чат дома.</p>
             </article>
 
             <article class="plan-card plan-featured">
               <div class="plan-head">
-                <h4 data-i18n="plan_vip">VIP (популярный)</h4>
-                <span class="plan-rate">140 ₸ / кв</span>
+                <h4 data-i18n="plan_std">Стандарт (ВСЁ ВКЛЮЧЕНО)</h4>
+                <span class="plan-rate" id="stdRate">120 ₸ / кв.</span>
               </div>
-              <div class="plan-total" id="vipTotal">11 200 ₸</div>
-              <p class="plan-note" data-i18n="plan_vip_note">Всё из «Стандарта» + AI-помощник и отчёты по Приказу № 163 (PDF/Excel).</p>
+              <div class="plan-total" id="stdTotal">9 600 ₸</div>
+              <p class="plan-note" data-i18n="plan_std_note">Все функции Fixly за 120 ₸: заявки с ИИ, показания счётчиков (ИПУ) по фото, отчёты № 163 (PDF/Excel), квитанции, опросы по м², QR-пропуска, претензии должникам и биржа мастеров. Банковские интеграции — демо-режим (без банковских API-ключей).</p>
             </article>
 
             <article class="plan-card">
               <div class="plan-head">
-                <h4 data-i18n="plan_max">Max</h4>
-                <span class="plan-rate">160 ₸ / кв</span>
+                <h4 data-i18n="plan_custom">По договорённости</h4>
+                <span class="plan-rate" data-i18n="plan_custom_rate">от 50 ₸ / кв.</span>
               </div>
-              <div class="plan-total" id="maxTotal">12 800 ₸</div>
-              <p class="plan-note" data-i18n="plan_max_note">Расширенный контроль выписок, претензии нотариусу и приоритетная поддержка.</p>
+              <div class="plan-total" id="customTotal">от 4 000 ₸</div>
+              <p class="plan-note" data-i18n="plan_custom_note">Для крупных ЖК и управляющих компаний (не меньше 50 ₸ с квартиры): все функции Fixly, мульти-дом и индивидуальное сопровождение.</p>
             </article>
           </div>
         </div>
